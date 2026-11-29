@@ -10,7 +10,7 @@ export function CarouselCard({ section, onOpen }: Props) {
   return (
     <button
       aria-label={`Abrir sección ${section.title}`}
-      className="group relative flex h-[clamp(380px,44vh,430px)] shrink-0 basis-[72%] cursor-pointer flex-col overflow-hidden rounded-card border border-line bg-surface text-left transition-[scale,border-color] duration-300 ease-out hover:z-10 hover:border-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-safe:hover:scale-[1.04] motion-reduce:transition-colors motion-reduce:duration-200 sm:basis-[calc((100%_-_var(--spacing-carousel))/2)] lg:basis-[calc((100%_-_2*var(--spacing-carousel))/3)]"
+      className="enter-card group relative flex h-[clamp(380px,44vh,430px)] shrink-0 basis-[72%] cursor-pointer flex-col overflow-hidden rounded-card border border-line bg-surface text-left transition-[scale,border-color] duration-300 ease-out hover:z-10 hover:border-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-safe:hover:scale-[1.04] motion-reduce:transition-colors motion-reduce:duration-200 sm:basis-[calc((100%_-_var(--spacing-carousel))/2)] lg:basis-[calc((100%_-_2*var(--spacing-carousel))/3)]"
       data-slide
       onClick={onOpen}
       type="button"
@@ -30,7 +30,7 @@ export function CarouselCard({ section, onOpen }: Props) {
           <Icon name={section.icon} />
         </span>
         <div>
-          <h2 className="text-xl font-semibold tracking-[-0.02em]">{section.title}</h2>
+          <h2 className="text-xl font-bold tracking-[-0.02em]">{section.title}</h2>
           <p className="mt-2 text-sm leading-relaxed text-muted">{section.description}</p>
         </div>
         <span className="mt-auto inline-flex items-center gap-1.5 text-xs text-muted transition-colors group-hover:text-accent">

@@ -9,7 +9,7 @@ type Props = {
 export function ExperienceView({ onSelect }: Props) {
   return (
     <div>
-      <h2 className="text-2xl font-semibold tracking-[-0.02em]" id="modal-title">
+      <h2 className="text-2xl font-bold tracking-[-0.02em]" id="modal-title">
         Experiencia
       </h2>
 
@@ -29,7 +29,7 @@ export function ExperienceView({ onSelect }: Props) {
                 />
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block font-medium">{entry.name}</span>
+                <span className="block font-semibold">{entry.name}</span>
                 <span className="mt-1 block text-sm leading-relaxed text-muted">{entry.summary}</span>
                 <span className="mt-3 flex flex-wrap gap-2">
                   {entry.stack.map((technology) => (

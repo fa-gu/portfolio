@@ -114,7 +114,7 @@ export function ModalShell({
                 <span className="truncate text-ink">{detailName}</span>
               </div>
             ) : (
-              <span className="text-sm font-medium text-ink">
+              <span className="text-sm font-bold text-ink">
                 {sections.find((item) => item.id === section)?.title}
               </span>
             )}

@@ -6,10 +6,10 @@ export function ExperienceDetailView({ entry }: { entry: ExperienceEntry }) {
     <div className="space-y-8">
       <div>
         <p className="text-xs uppercase tracking-[0.12em] text-muted">{entry.context}</p>
-        <h2 className="mt-2 text-2xl font-semibold tracking-[-0.02em]" id="modal-title">
+        <h2 className="mt-2 text-2xl font-bold tracking-[-0.02em]" id="modal-title">
           {entry.role}
         </h2>
-        <p className="mt-2 font-mono text-xs text-muted">
+        <p className="mt-2 text-xs text-muted">
           {entry.period} · {entry.duration}
         </p>
         {entry.location && <p className="mt-1 text-xs text-muted">{entry.location}</p>}

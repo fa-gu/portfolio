@@ -9,10 +9,10 @@ export function AboutView() {
   return (
     <div className="space-y-8">
       <div>
-        <h2 className="text-2xl font-semibold tracking-[-0.02em]" id="modal-title">
+        <h2 className="text-2xl font-bold tracking-[-0.02em]" id="modal-title">
           {profile.name}
         </h2>
-        <p className="mt-2 flex items-start gap-2 text-sm text-muted">
+        <p className="mt-2 flex items-start gap-2 text-sm font-semibold text-muted">
           <Icon className="mt-0.5 size-4 shrink-0" name="code-2" />
           <span>{profile.headline}</span>
         </p>
@@ -56,7 +56,7 @@ export function AboutView() {
       {cvUrl && (
         <div className="border-t border-line pt-6">
           <a
-            className="inline-flex items-center gap-2 rounded-md bg-accent px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-accent/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            className="inline-flex items-center gap-2 rounded-md bg-accent px-3 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             href={cvUrl}
             rel="noopener noreferrer"
             target="_blank"

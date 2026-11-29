@@ -8,10 +8,10 @@ type Props = {
 export function ProjectsView({ onSelect }: Props) {
   return (
     <div>
-      <h2 className="text-2xl font-semibold tracking-[-0.02em]" id="modal-title">
+      <h2 className="text-2xl font-bold tracking-[-0.02em]" id="modal-title">
         Proyectos
       </h2>
-      <p className="mt-2 text-sm text-muted">
+      <p className="mt-2 text-sm font-semibold text-muted">
         Aplicaciones y automatizaciones creadas para experimentar con tecnologías y distintos stacks.
       </p>
 
@@ -31,7 +31,7 @@ export function ProjectsView({ onSelect }: Props) {
                 />
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block font-medium">{project.name}</span>
+                <span className="block font-semibold">{project.name}</span>
                 <span className="mt-1 block text-sm leading-relaxed text-muted">
                   {project.summary}
                 </span>
