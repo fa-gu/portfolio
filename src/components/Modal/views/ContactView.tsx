@@ -36,10 +36,10 @@ export function ContactView() {
 
   return (
     <div>
-      <h2 className="text-2xl font-semibold tracking-[-0.02em]" id="modal-title">
+      <h2 className="text-2xl font-bold tracking-[-0.02em]" id="modal-title">
         Contacto
       </h2>
-      <p className="mt-2 text-sm text-muted">Preferentemente por correo electrónico.</p>
+      <p className="mt-2 text-sm font-semibold text-muted">Preferentemente por correo electrónico.</p>
 
       <ul className="mt-8 border-t border-line">
         {contact.map((item) => (

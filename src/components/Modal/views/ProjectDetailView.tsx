@@ -7,7 +7,7 @@ export function ProjectDetailView({ project }: { project: Project }) {
     <div className="space-y-8">
       <div>
         <p className="text-xs uppercase tracking-[0.12em] text-muted">Proyecto propio</p>
-        <h2 className="mt-2 text-2xl font-semibold tracking-[-0.02em]" id="modal-title">
+        <h2 className="mt-2 text-2xl font-bold tracking-[-0.02em]" id="modal-title">
           {project.name}
         </h2>
         <p className="mt-2 text-sm text-muted">{project.summary}</p>
