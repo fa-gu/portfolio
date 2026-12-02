@@ -1,6 +1,6 @@
 export function Header() {
   return (
-    <header className="flex h-[72px] flex-col items-center justify-center gap-1.5 sm:h-[104px] sm:gap-2">
+    <header className="flex h-[72px] flex-col items-center justify-center gap-1.5 sm:h-[104px] sm:gap-2 lg:items-start">
       <p className="enter-subtitle text-[10px] font-semibold uppercase tracking-[0.2em] text-muted sm:text-xs">
         PORTFOLIO PERSONAL
       </p>
