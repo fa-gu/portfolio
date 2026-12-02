@@ -1,7 +1,6 @@
 import { useCallback, useReducer } from 'react'
 import { AmbientGlow } from './components/AmbientGlow'
-import { Carousel } from './components/Carousel/Carousel'
-import { Header } from './components/Header'
+import { Hero } from './components/Hero/Hero'
 import { ModalContent } from './components/Modal/ModalContent'
 import { ModalShell } from './components/Modal/ModalShell'
 import { experience } from './data/experience'
@@ -51,12 +50,9 @@ export default function App() {
 
   return (
     <>
-      <div className="relative isolate flex min-h-dvh flex-col justify-center">
+      <div className="relative isolate min-h-dvh">
         <AmbientGlow />
-        <Header />
-        <div className="[&>main]:min-h-0">
-          <Carousel onOpen={(section) => dispatch({ type: 'OPEN', section })} />
-        </div>
+        <Hero onOpen={(section) => dispatch({ type: 'OPEN', section })} />
       </div>
       {modal.open && (
         <ModalShell

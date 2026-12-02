@@ -27,7 +27,6 @@ export interface SectionMeta {
   id: SectionId
   title: string
   description: string
-  image: string
   icon: IconName
 }
 
